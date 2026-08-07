@@ -16,8 +16,6 @@
 
 ## Luka Adzic
 
-**Building & Compiling**
-
 [lukaadzic.dev](https://lukaadzic.dev) • [LinkedIn](https://linkedin.com/in/lukaadzic/) • [Instagram](https://www.instagram.com/lukaadzic7/)
 
 </div>
