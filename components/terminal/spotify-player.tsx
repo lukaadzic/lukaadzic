@@ -15,7 +15,7 @@ type SpotifyPlayerProps = {
 /** How long after `ready` we wait for `playback_started` before concluding
  * the browser (almost always iOS/mobile Safari) ate the autoplay gesture. */
 const NUDGE_DELAY_MS = 1400;
-const NUDGE_TEXT = "tap ▶ to play — your phone wants the honors.";
+const NUDGE_TEXT = "tap ▶ to play, your phone wants the honors.";
 
 type NudgeState = "hidden" | "visible" | "leaving";
 

@@ -45,7 +45,7 @@ export function VatreniOutput() {
 				<SpotifyPlayer trackId={VATRENI_SONG.spotifyTrackId} height={80} />
 			</div>
 			<p className="mt-2 text-faint">
-				4 straight world cup shootout wins ('18, '22) — try `penalty`
+				4 straight world cup shootout wins ('18, '22), try `penalty`
 			</p>
 		</div>
 	);

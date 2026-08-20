@@ -5,7 +5,7 @@ type HistoryOutputProps = {
 /** `history` — the commands run this session, numbered like a real shell. */
 export function HistoryOutput({ commands }: HistoryOutputProps) {
 	if (commands.length === 0) {
-		return <p className="text-muted">No commands yet — this is the first.</p>;
+		return <p className="text-muted">No commands yet, this is the first.</p>;
 	}
 
 	return (

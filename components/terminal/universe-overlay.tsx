@@ -249,7 +249,7 @@ export function UniverseOverlay({
 						else starButtonRefs.current.delete(star.id);
 					}}
 					type="button"
-					aria-label={`${star.label} — view`}
+					aria-label={`view ${star.label}`}
 					aria-expanded={activeId === star.id}
 					onClick={(event) => handleStarClick(star, event)}
 					className="universe-star universe-star-in absolute"

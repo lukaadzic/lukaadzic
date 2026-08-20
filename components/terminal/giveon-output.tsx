@@ -22,7 +22,7 @@ export function GiveonOutput({ track }: GiveonOutputProps) {
 				<SpotifyPlayer trackId={track.spotifyTrackId} />
 			</div>
 			<p className="mt-2 text-faint">
-				{BELOVED.title} — {BELOVED.artist} · {BELOVED.year}
+				{BELOVED.title} · {BELOVED.artist} · {BELOVED.year}
 			</p>
 			<ExternalLink
 				href={BELOVED.spotifyUrl}

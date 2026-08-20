@@ -327,8 +327,8 @@ const NO_ESCAPE = "there is no escape. try `cv` instead.";
 
 /** A little personality for the 1-in-3 unlucky typo — rotates between variants. */
 const SASSY_SUFFIXES = [
-	" — try `help`, it's there for a reason.",
-	" — try `ls -la`, there's more here than it looks.",
+	", try `help`, it's there for a reason.",
+	", try `ls -la`, there's more here than it looks.",
 ];
 
 /**

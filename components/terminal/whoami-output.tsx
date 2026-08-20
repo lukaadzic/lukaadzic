@@ -11,7 +11,7 @@ export function WhoamiOutput() {
 			<p>
 				<span className="text-foreground">{SITE.name}</span>
 				<span className="text-muted">
-					{" — "}
+					{", "}
 					{TAGLINE_PARTS.map((part, index) =>
 						part.href ? (
 							<ExternalLink
@@ -28,7 +28,7 @@ export function WhoamiOutput() {
 				</span>
 			</p>
 			<p className="text-muted">
-				age: <LiveAge />
+				age is <LiveAge />
 			</p>
 		</div>
 	);
