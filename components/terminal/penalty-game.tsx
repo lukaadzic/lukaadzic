@@ -75,8 +75,8 @@ function skippedKicksNote(state: ShootoutState, winner: Kicker): string | null {
 			: "Croatia doesn't even need their remaining kicks.";
 	}
 	return croLeft === 1
-		? "Croatia's last kick can't save them — it never happens."
-		: "Croatia's remaining kicks can't save them — they never happen.";
+		? "Croatia's last kick can't save them, it never happens."
+		: "Croatia's remaining kicks can't save them, they never happen.";
 }
 
 /** Exported so the `/404` page can reuse the exact same goalmouth frame for
@@ -139,7 +139,7 @@ function GoalFrame({
 
 /** Scoreline icons; the newest one pops as it lands. */
 function ScoreIcons({ kicks, pop }: { kicks: Kick[]; pop: boolean }) {
-	if (kicks.length === 0) return "—";
+	if (kicks.length === 0) return "-";
 	const head = kicks.slice(0, -1).map(icon).join("");
 	return (
 		<>
@@ -341,7 +341,7 @@ export function PenaltyGame() {
 	const roundLabel =
 		roundNumber <= REGULATION_KICKS
 			? `round ${roundNumber} of ${REGULATION_KICKS}`
-			: `sudden death — kick ${roundNumber - REGULATION_KICKS}`;
+			: `sudden death, kick ${roundNumber - REGULATION_KICKS}`;
 
 	const phaseLabel =
 		phase === "shoot" || phase === "shootSuspense"
@@ -359,7 +359,7 @@ export function PenaltyGame() {
 	return (
 		<div className="leading-relaxed">
 			<p className="text-[#e63946]">
-				⚽ penalty — vs Livaković (the 2022 wall)
+				⚽ penalty · vs Livaković (the 2022 wall)
 			</p>
 			<p
 				key={`${roundLabel} · ${phaseLabel}`}
@@ -376,7 +376,7 @@ export function PenaltyGame() {
 			{(phase === "shoot" || phase === "shootSuspense") && (
 				<>
 					<SideButtons
-						prompt="you shoot. Livaković's saved harder shots than yours — pick a side."
+						prompt="you shoot. Livaković's saved harder shots than yours, pick a side."
 						verb="shoot"
 						disabled={phase === "shootSuspense"}
 						onPick={handleShoot}
@@ -405,7 +405,7 @@ export function PenaltyGame() {
 							<ResultLine
 								verdict="GOAL"
 								good
-								rest={`. Livaković dove to the ${SIDE_LABEL[lastYourShot.keeperSide]} — you went to the ${SIDE_LABEL[lastYourShot.side]}.`}
+								rest={`. Livaković dove to the ${SIDE_LABEL[lastYourShot.keeperSide]}, you went to the ${SIDE_LABEL[lastYourShot.side]}.`}
 							/>
 						) : (
 							<ResultLine
@@ -417,7 +417,7 @@ export function PenaltyGame() {
 						{(phase === "dive" || phase === "diveSuspense") && (
 							<>
 								<SideButtons
-									prompt="Croatia shoots. you keep — pick a side to dive."
+									prompt="Croatia shoots. you keep, pick a side to dive."
 									verb="dive"
 									disabled={phase === "diveSuspense"}
 									onPick={handleDive}
@@ -448,7 +448,7 @@ export function PenaltyGame() {
 							<ResultLine
 								verdict="SAVED"
 								good
-								rest={`! You dove to the ${SIDE_LABEL[lastHrvShot.yourDive]} and got it — Croatia's finally human.`}
+								rest={`! You dove to the ${SIDE_LABEL[lastHrvShot.yourDive]} and got it, Croatia's finally human.`}
 							/>
 						) : (
 							<ResultLine
@@ -456,7 +456,7 @@ export function PenaltyGame() {
 								good={false}
 								rest={
 									lastHrvShot.yourDive === lastHrvShot.hrvSide
-										? ". You guessed correctly — didn't matter. Clinical."
+										? ". You guessed correctly, didn't matter. Clinical."
 										: ". Croatia doesn't miss when it matters."
 								}
 							/>

@@ -27,7 +27,7 @@ export function SeoContent() {
 						) : (
 							job.org
 						)}{" "}
-						({job.location}, {job.period}) — {job.description}
+						({job.location}, {job.period}), {job.description}
 					</li>
 				))}
 			</ul>
@@ -40,8 +40,8 @@ export function SeoContent() {
 						    tab order ahead of the interactive terminal. */}
 						<a href={project.href} tabIndex={-1}>
 							{project.slug}
-						</a>{" "}
-						— {project.description}
+						</a>
+						, {project.description}
 					</li>
 				))}
 			</ul>

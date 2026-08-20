@@ -191,7 +191,7 @@ export function NotFoundTerminal() {
 			)}
 			{showLine1 && (
 				<p className="mt-4 penalty-fade text-foreground">
-					404 — that one went over the crossbar.
+					404, that one went over the crossbar.
 				</p>
 			)}
 			{showLine2 && (

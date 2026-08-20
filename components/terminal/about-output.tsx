@@ -32,7 +32,7 @@ function WorkRow() {
 					<span key={`${part.text}-${index}`}>{part.text}</span>
 				),
 			)}
-			{" — full history: try `work`"}
+			{" · full history, try `work`"}
 		</>
 	);
 }
@@ -45,7 +45,7 @@ const ROWS: Array<[string, ReactNode]> = [
 	["roots", SITE.roots],
 	["age", <LiveAge key="age" />],
 	["focus", SITE.focus],
-	["projects", `${PROJECTS.length} shipped — try \`projects\``],
+	["projects", `${PROJECTS.length} shipped, try \`projects\``],
 	[
 		"contact",
 		<a

@@ -69,7 +69,7 @@ export const CLOSE_ALERT = {
 } as const;
 
 export const VATRENI = {
-	heading: "Vatreni 🔥 — Hrvatska",
+	heading: "Vatreni 🔥 · Hrvatska",
 	summary: "2018 World Cup finalists · 2022 bronze",
 	closer: "idemo!",
 } as const;
@@ -86,7 +86,7 @@ export const VATRENI_SONG = {
 } as const;
 
 export const MODRIC = {
-	headline: "Luka Modrić — #10",
+	headline: "Luka Modrić · #10",
 	stats:
 		"Ballon d'Or 2018 · 6× Champions League · Croatia's most-capped player",
 	moment: "captained the 2018 World Cup final run",
@@ -101,10 +101,10 @@ export const MODRIC = {
  * shootout facts, same rule as everything else here.
  */
 export const SHOOTOUT_HISTORY = [
-	"2018 R16 vs Denmark: won 3-2 on pens. Subašić saved three. You were saying?",
-	"2018 QF vs Russia: won 4-3 on pens. Rakitić scored the winner — same as he did against Denmark.",
-	"2022 R16 vs Japan: won 3-1 on pens. Livaković saved three.",
-	"2022 QF vs Brazil: won 4-2 on pens. Livaković saved from Rodrygo, Marquinhos hit the post, and Modrić was among the scorers.",
+	"2018 R16 vs Denmark, won 3-2 on pens. Subašić saved three. You were saying?",
+	"2018 QF vs Russia, won 4-3 on pens. Rakitić scored the winner, same as he did against Denmark.",
+	"2022 R16 vs Japan, won 3-1 on pens. Livaković saved three.",
+	"2022 QF vs Brazil, won 4-2 on pens. Livaković saved from Rodrygo, Marquinhos hit the post, and Modrić was among the scorers.",
 	"four straight World Cup shootout wins across 2018 and 2022. Croatia has never lost one.",
 ] as const;
 
@@ -112,7 +112,7 @@ export const SHOOTOUT_HISTORY = [
  * Subašić kept goal in the 2018 shootouts, Livaković in the 2022 ones. */
 export const PENALTY_END_MESSAGES = {
 	win: "you out-shot the shootout GOATs. screenshot this, nobody will believe you.",
-	loss: "Livaković remains a wall. Subašić owned 2018, Livaković owned 2022 — you're in good company.",
+	loss: "Livaković remains a wall. Subašić owned 2018, Livaković owned 2022, and you're in good company.",
 } as const;
 
 /**
@@ -147,12 +147,12 @@ export const DESTINY = {
 		intro: "reading /etc/loved-ones...",
 		lines: [
 			{
-				text: "❤  destiny       — my sweet angel girl. the one.",
+				text: "❤  destiny       - my sweet angel girl. the one.",
 				pink: true,
 			},
-			{ text: "🐶  baby          — best beagle alive", pink: false },
+			{ text: "🐶  baby          - best beagle alive", pink: false },
 			{
-				text: "🐱  modro + vida  — kittens (born apr 13, 2026)",
+				text: "🐱  modro + vida  - kittens (born apr 13, 2026)",
 				pink: false,
 			},
 		],
@@ -182,7 +182,7 @@ export const DESTINY = {
 		},
 	],
 	terminal: {
-		title: "classified — destiny.txt",
+		title: "classified-destiny.txt",
 		rows: [
 			{ key: "name", value: "destiny", tone: "pink" },
 			{ key: "status", value: "my sweet angel girl ♡", tone: "green" },
@@ -193,7 +193,7 @@ export const DESTINY = {
 	},
 	classified: {
 		header: "╔═ CLASSIFIED ═╗",
-		caption: "destiny — my angel girl",
+		caption: "destiny, my angel girl",
 		footer: "// you weren't supposed to find this",
 	},
 	card: {
@@ -303,7 +303,7 @@ export const PETS: readonly Pet[] = [
 		nameColor: "#efe6d8",
 		species: "domestic shorthair",
 		caption:
-			"wild rascal — always jumping, always wrestling his brother. white paws. named after domagoj vida.",
+			"wild rascal, always jumping, always wrestling his brother. white paws. named after domagoj vida.",
 		bornLine: "born apr 13, 2026",
 		palette: {
 			".": "transparent",

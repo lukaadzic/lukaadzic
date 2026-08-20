@@ -52,7 +52,7 @@ export function DestinyOutput() {
 			<p className="mt-1.5 text-faint">
 				{DESTINY_SONG.artist} · {DESTINY_SONG.album}
 			</p>
-			<p className="mt-3 text-faint">there's more —</p>
+			<p className="mt-3 text-faint">there's more...</p>
 			<div className="mt-1.5 flex flex-wrap gap-2">
 				<button
 					type="button"

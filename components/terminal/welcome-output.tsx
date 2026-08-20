@@ -65,7 +65,7 @@ export function WelcomeOutput() {
 			</pre>
 
 			<p className="welcome-line welcome-line-3 mt-2 text-foreground">
-				Hi, I&apos;m {FIRST_NAME} —{" "}
+				Hi, I&apos;m {FIRST_NAME},{" "}
 				{TAGLINE_PARTS.map((part, index) =>
 					part.href ? (
 						<ExternalLink

@@ -17,7 +17,7 @@ type TerminalWindowProps = {
 	children: ReactNode;
 };
 
-const TITLE = "lukaadzic — -zsh — 80×24";
+const TITLE = "lukaadzic · -zsh · 80×24";
 // Doesn't exist yet — MinimizeDock falls back to a green `L` mark via
 // `onError` until this file is dropped into `public/images/`.
 const KID_PHOTO_SRC = "/images/luka-kid.jpg";
