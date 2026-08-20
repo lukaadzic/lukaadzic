@@ -15,26 +15,26 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
 		org: "Community for Rigor",
 		href: SITE.workLinks.c4r,
 		location: "Philadelphia, PA",
-		period: "May 2026 – present",
+		period: "May 2026 to present",
 		description:
-			"Building interactive lessons for a research-backed learning platform in React, Next.js, and MongoDB — live across 7+ university partners, plus the D3 charts and peer-response comparisons behind the stats modules.",
+			"Scaled an NIH-funded research-rigor platform to 10,000+ students across 7+ institutions with interactive React/Next.js exercises, building the MongoDB backend plus the D3.js peer-comparison tools behind it.",
 	},
 	{
 		role: "AI Researcher",
 		org: "The Wharton School, UPenn",
 		href: SITE.workLinks.wharton,
 		location: "Philadelphia, PA",
-		period: "March 2026 – present",
+		period: "March 2026 to present",
 		description:
-			"Engineering agentic systems that automate hypothesis generation and analysis in statistical genetics, using LLMs to synthesize literature and genomic data so the research stays reproducible.",
+			"Built an explainable pipeline on 40,000+ UK Biobank records comparing a Random Forest baseline to a fine-tuned LLaMA-3-8B, plus a multi-agent pipeline scoring literature evidence for 1,700+ candidate predictors.",
 	},
 	{
 		role: "Quantitative Researcher",
 		org: "University of Sydney",
 		href: SITE.workLinks.sydney,
 		location: "Sydney, Australia",
-		period: "May 2025 – August 2025",
+		period: "May 2025 to August 2025",
 		description:
-			"Modeled 26+ S&P 500 companies in Python and MATLAB to catch speculative price bubbles, then ran rolling-window backtests across volatility regimes to stress-test the signals.",
+			"Built econometric and time-series models in Python and MATLAB to detect speculative price bubbles across 26+ S&P 500 companies, then ran rolling-window backtests across volatility regimes to test signal stability.",
 	},
 ];
