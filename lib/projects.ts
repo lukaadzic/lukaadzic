@@ -13,13 +13,13 @@ export const PROJECTS: Project[] = [
 	{
 		slug: "maritime-penn-web-app",
 		description:
-			"Penn's first maritime club — founder & president, 100+ members",
+			"Penn's first maritime club, founder and president, 100+ members",
 		href: "https://pennmaritime.club/",
 	},
 	{
 		slug: "algorithmic-trading-system-live-pnl",
 		description:
-			"Live systematic trading system — quantitative trend signals plus NLP sentiment on real capital, 22% realized return in two months.",
+			"Live systematic trading system running quantitative trend signals plus NLP sentiment on real capital, up 22% in two months.",
 		href: "https://github.com/lukaadzic/Live-Algorithmic-Trading-System",
 	},
 	{
@@ -27,5 +27,11 @@ export const PROJECTS: Project[] = [
 		description:
 			"Cracking EAFC/FIFA's dynamic difficulty algorithms through OpenCV and ML-driven pattern recognition.",
 		href: "https://github.com/lukaadzic/fifa-momentum-tracker",
+	},
+	{
+		slug: "gnt-ai",
+		description:
+			"Governs what deployed AI agents are allowed to do at a company. Checks every action against real, PR-approved company rules before it runs, and blocks or escalates anything that doesn't clear.",
+		href: "https://github.com/gnt-ai/gnt",
 	},
 ];

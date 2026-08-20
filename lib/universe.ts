@@ -25,12 +25,12 @@ export type Star = {
 	 * touching another label, a star, or a constellation line. */
 	labelSide?: "left" | "right" | "top" | "bottom";
 	/** Core dot diameter in px. Defaults applied by `universe-overlay.tsx`
-	 * when omitted. `pennyone` is deliberately the largest — the endpoint of
+	 * when omitted. `gnt` is deliberately the largest — the endpoint of
 	 * the chain. */
 	size?: number;
 	/** Glow/core color. Defaults to a muted white when omitted. `destiny`
 	 * keeps the one reserved named-color exception (`#f0a6ca`); `roots` gets
-	 * a subtle red tint for the homeland, `pennyone` a bright warm glow as
+	 * a subtle red tint for the homeland, `gnt` a bright warm glow as
 	 * the brightest star. */
 	accent?: string;
 	/** 1-2 sentences, lowercase, shown in the star's card on click. */
@@ -40,7 +40,7 @@ export type Star = {
 /** A faint line drawn between two star ids — the constellation is the real
  * chronological chain: roots, childhood abroad, school, current work, and
  * the ambition it's pointed at. `c4r` branches off `purm` instead of sitting
- * in-line — a real fork, not a straight line to Pennyone. `destiny` is
+ * in-line — a real fork, not a straight line to gnt.ai. `destiny` is
  * deliberately unlinked — the fixed star everything else orbits, not a
  * waypoint on the trajectory. */
 export const LINKS: readonly (readonly [string, string])[] = [
@@ -48,7 +48,7 @@ export const LINKS: readonly (readonly [string, string])[] = [
 	["china", "wharton"],
 	["wharton", "sydney"],
 	["sydney", "purm"],
-	["purm", "pennyone"],
+	["purm", "gnt"],
 	["purm", "c4r"],
 ] as const;
 
@@ -85,7 +85,7 @@ export const STARS: readonly Star[] = [
 		y: 40,
 		labelSide: "right",
 		blurb:
-			"penn grip, summer 2025 — quantitative research at the university of sydney.",
+			"penn grip, summer 2025. quantitative research at the university of sydney.",
 	},
 	{
 		id: "purm",
@@ -94,7 +94,7 @@ export const STARS: readonly Star[] = [
 		y: 26,
 		labelSide: "top",
 		blurb:
-			"penn undergraduate research mentorship @ wharton — an ml pipeline over uk biobank's 500k profiles, predicting who reaches the top of finance and using llms to explain why.",
+			"penn undergraduate research mentorship @ wharton. an ml pipeline over uk biobank's 500k profiles, predicting who reaches the top of finance and using llms to explain why.",
 	},
 	{
 		id: "c4r",
@@ -103,17 +103,18 @@ export const STARS: readonly Star[] = [
 		y: 44,
 		labelSide: "bottom",
 		blurb:
-			"building interactive stats education — react, next.js, d3 — on a research-backed platform serving students across 7+ institutions.",
+			"building interactive stats education in react, next.js, and d3, on a research-backed platform serving students across 7+ institutions.",
 	},
 	{
-		id: "pennyone",
-		label: "pennyone",
+		id: "gnt",
+		label: "gnt.ai",
 		x: 90,
 		y: 12,
 		labelSide: "left",
 		size: 8,
 		accent: "#ffe9b8",
-		blurb: "building pennyone — the new generation of ai assistant.",
+		blurb:
+			"building gnt.ai, a dev tool that governs what deployed ai agents are allowed to do at a company before they act.",
 	},
 	{
 		id: "destiny",
@@ -127,7 +128,7 @@ export const STARS: readonly Star[] = [
 	},
 ] as const;
 
-export const UNIVERSE_HEADER = "luka@universe — the whole picture";
+export const UNIVERSE_HEADER = "luka@universe, the whole picture";
 /** The exit control's visible label (`universe-overlay.tsx` renders it as a
  * real tappable button, not passive text, since Esc doesn't exist on
  * phones) — desktop prefixes a faint "esc · " before it, kept inline in the
