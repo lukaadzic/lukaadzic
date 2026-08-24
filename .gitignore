@@ -50,6 +50,10 @@ next-env.d.ts
 .vercel
 .gstack/
 
+# a separate project (its own git repo) that lives here locally — not part of
+# this site, and its nested biome.json breaks `bun run lint` if biome sees it
+lukaadzic-profile/
+
 # profile art (local generation intermediates, not part of the site)
 .venv-profile-art/
 source-photo.jpg
