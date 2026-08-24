@@ -12,7 +12,9 @@
 			"!**/node_modules/**",
 			"!**/.next/**",
 			"!**/.vercel/**",
-			"!**/.gstack/**"
+			"!**/.gstack/**",
+			"!**/.claude/**",
+			"!**/lukaadzic-profile/**"
 		]
 	},
 	"formatter": {
