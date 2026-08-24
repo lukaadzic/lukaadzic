@@ -1,3 +1,5 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import type { NextConfig } from "next";
 
 // 'unsafe-inline' is required by Next's bootstrap scripts and the JSON-LD
@@ -62,6 +64,14 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+	// Next infers the workspace root by walking up for a lockfile, and a stray
+	// package.json/package-lock.json in the home directory wins over this
+	// project's bun.lock. That sent postcss looking for `tailwindcss` in
+	// ~/node_modules (which doesn't exist), so every `next dev` page compile
+	// failed to resolve it and the site rendered unstyled. Pin the root here.
+	turbopack: {
+		root: path.dirname(fileURLToPath(import.meta.url)),
+	},
 	async headers() {
 		return [
 			{
