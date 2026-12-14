@@ -33,7 +33,7 @@ type UniverseOverlayProps = {
 	onExited: () => void;
 };
 
-const DEFAULT_ACCENT = "#c7d0da";
+const DEFAULT_ACCENT = "#e6e6e6";
 const DEFAULT_SIZE = 3;
 
 /** Maps a star's `labelSide` to the CSS class that positions its label —

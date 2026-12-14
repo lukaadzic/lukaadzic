@@ -12,8 +12,9 @@ window down to a floating look; it now opens the **expanding universe**
 easter egg instead (`universe-overlay.tsx`, opened/closed from
 `terminal-window.tsx`): a full-viewport dark cosmos of his real life trajectory as a
 clickable constellation, content in `lib/universe.ts` (luka-editable, marked
-as seed placeholders). The cosmos backdrop itself (near-black base gradient +
-three layers of twinkling/drifting starfield dust) is a shared component,
+as seed placeholders). The cosmos backdrop itself (a monochrome ASCII nebula: soft
+domain-warped ribbons of `· . : ~` glyphs plus sparse twinkling stars, drawn
+on a canvas over charcoal) is a shared component,
 `cosmos-sky.tsx` — the yellow light's minimize splash uses the exact same
 one, so both eggs read as one product at different zoom levels rather than
 two different backdrops. The window itself scales down slightly and fades,
@@ -112,10 +113,10 @@ progress line (`compiling ▓▓▓▓▓░░░░░ 47%`) that crawls, stal
 drops back on a loop that never finishes — it's v0.1, still compiling,
 that's the joke — under a faint `click anywhere to restore` hint. No
 constellation stars or labels show on the splash, just the ambient
-starfield — the constellation is the universe's alone. `CosmosSky` is plain
-CSS (no WebGL, no lazy-loaded chunk), so it paints instantly and needs no
-loading fallback; `prefers-reduced-motion` gives both eggs a static
-starfield (no twinkle, no drift) via the same CSS rules. Click anywhere on
+starfield — the constellation is the universe's alone. `CosmosSky` is a small
+hand-written canvas loop (no library, no WebGL, no lazy chunk, 30fps,
+paused with the tab), so it paints instantly and needs no loading fallback;
+`prefers-reduced-motion` draws one still frame instead of animating. Click anywhere on
 the splash (or
 Enter/Space on the focused icon, or Esc from anywhere) restores — as a real
 crossfade: the splash's own fade-out and the window's fade-in both start on
@@ -345,8 +346,8 @@ that same registry, so every path renders identical output.
   in sync when adding content sections.
 - **No new dependencies without a strong reason.** Currently 4 runtime deps:
   `next`, `react`, `react-dom`, `@vercel/analytics`. Both the minimize
-  splash and the expanding-universe cosmos backdrops are plain CSS
-  (`cosmos-sky.tsx`) — no shader/WebGL stack. Justify any addition.
+  splash and the expanding-universe cosmos backdrops are one hand-written
+  2D canvas (`cosmos-sky.tsx`) — no shader/WebGL stack, no animation lib. Justify any addition.
 
 ## Git & attribution
 

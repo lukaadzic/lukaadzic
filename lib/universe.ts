@@ -29,9 +29,8 @@ export type Star = {
 	 * the chain. */
 	size?: number;
 	/** Glow/core color. Defaults to a muted white when omitted. `destiny`
-	 * keeps the one reserved named-color exception (`#f0a6ca`); `roots` gets
-	 * a subtle red tint for the homeland, `gnt` a bright warm glow as
-	 * the brightest star. */
+	 * keeps the one reserved named-color exception (`#f0a6ca`); everything
+	 * else is monochrome, `gnt` pure white as the brightest star. */
 	accent?: string;
 	/** 1-2 sentences, lowercase, shown in the star's card on click. */
 	blurb: string;
@@ -57,7 +56,6 @@ export const STARS: readonly Star[] = [
 		x: 10,
 		y: 82,
 		labelSide: "right",
-		accent: "#e0645a",
 		blurb: "the roots. where everything starts.",
 	},
 	{
@@ -101,7 +99,7 @@ export const STARS: readonly Star[] = [
 		y: 12,
 		labelSide: "left",
 		size: 8,
-		accent: "#ffe9b8",
+		accent: "#ffffff",
 		blurb:
 			"building gnt.ai, a dev tool that governs what deployed ai agents are allowed to do at a company before they act.",
 	},
