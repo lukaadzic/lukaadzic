@@ -1,5 +1,5 @@
 import { ExternalLink } from "@/components/shared/external-link";
-import { PROJECTS, PROJECTS_HEADER } from "@/lib/projects";
+import { PROJECTS } from "@/lib/projects";
 
 /** Figures like `94.5%`, `2,000`, `5,000+`, `0.61` — not digits glued to the
  * end of a word (`LLaMA-3`). With a capture group, `split` keeps matches at odd
@@ -24,19 +24,15 @@ function Figures({ text }: { text: string }) {
 }
 
 /** Research-desk layout: each project is a short note (question / method /
- * result) under a ruled memo header — still plain terminal text, no cards. */
+ * result) — still plain terminal text, no cards. */
 export function ProjectsOutput() {
 	return (
 		<div>
-			<div className="flex justify-between text-[11px] uppercase tracking-[0.14em] text-faint">
-				<span>
-					{PROJECTS_HEADER} · {PROJECTS.length} notes
-				</span>
-			</div>
-			<div className="mt-1 border-t border-foreground/50" />
-			<div className="mt-[3px] border-t border-hairline" />
 			{PROJECTS.map((project) => (
-				<div key={project.slug} className="border-b border-hairline py-3.5">
+				<div
+					key={project.slug}
+					className="border-b border-hairline py-3.5 first:pt-0"
+				>
 					<div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
 						<ExternalLink
 							href={project.href}
