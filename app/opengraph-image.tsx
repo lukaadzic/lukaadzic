@@ -6,13 +6,13 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 const COLOR = {
-	background: "#0a0a0a",
-	chrome: "#1c1c1c",
+	background: "#0a0f1c",
+	chrome: "#0d1324",
 	hairline: "rgba(255, 255, 255, 0.08)",
 	foreground: "#ededed",
 	muted: "rgba(237, 237, 237, 0.55)",
 	// Mirrors --color-prompt in globals.css (no CSS vars in the OG renderer).
-	prompt: "#ffb454",
+	prompt: "#6ee7c8",
 	blue: "#6bc7f5",
 	red: "#ff5f57",
 	yellow: "#febc2e",

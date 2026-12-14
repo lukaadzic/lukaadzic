@@ -2,15 +2,17 @@
 
 @theme {
 	/* Palette */
-	--color-background: #0a0a0a;
+	--color-background: #0a0f1c;
 	--color-foreground: #ededed;
 	--color-muted: rgba(237, 237, 237, 0.5);
 	--color-faint: rgba(237, 237, 237, 0.35);
 	--color-hairline: rgba(255, 255, 255, 0.08);
-	--color-accent: #a9b8c4;
+	--color-accent: #8fb4ff;
+	/* Window chrome + dialogs. Translucent variants are color-mixed from it. */
+	--color-surface: #0d1324;
 	/* The brand color: prompt, banner, neofetch keys, selection tint. Semantic
 	   greens (penalty goal, executable in `ls`) stay literal on purpose. */
-	--color-prompt: #ffb454;
+	--color-prompt: #6ee7c8;
 
 	/* Type — no webfonts. On Apple devices these resolve to the real
 	   Terminal.app font (SF Mono / Menlo), which is the whole point. */
@@ -97,7 +99,7 @@ body {
 			ellipse 80% 60% at 50% 15%,
 			rgba(255, 255, 255, 0.05),
 			transparent 60%
-		), #0a0a0c;
+		), var(--color-background);
 	transition: padding 350ms cubic-bezier(0.32, 0.72, 0, 1);
 }
 
@@ -153,7 +155,7 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 	min-height: 0;
 	border-radius: 12px;
 	border: 1px solid rgba(255, 255, 255, 0.1);
-	background: rgba(30, 30, 32, 0.92);
+	background: color-mix(in srgb, var(--color-surface) 92%, transparent);
 	box-shadow:
 		0 0 0 0.5px rgba(0, 0, 0, 0.6),
 		0 20px 50px rgba(0, 0, 0, 0.55),
@@ -191,7 +193,9 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 [data-mode="fullscreen"] .terminal-window-titlebar {
 	flex-shrink: 0;
 	z-index: 20;
-	background-color: rgba(30, 30, 32, 0.88);
+	background-color: color-mix(in srgb, var(--color-surface) 88%, transparent);
+	border-bottom: 1px solid
+		color-mix(in srgb, var(--color-accent) 12%, transparent);
 }
 
 /* The internal scroll container. `overscroll-behavior: contain` stops
@@ -845,7 +849,7 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 .close-alert-surface {
 	border-radius: 12px;
 	border: 1px solid rgba(255, 255, 255, 0.1);
-	background: rgba(30, 30, 32, 0.97);
+	background: color-mix(in srgb, var(--color-surface) 97%, transparent);
 	box-shadow:
 		0 0 0 0.5px rgba(0, 0, 0, 0.6),
 		0 20px 50px rgba(0, 0, 0, 0.55),
@@ -917,14 +921,14 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 /* The "run it all" chip gets a hint of the accent color at rest. */
 .terminal-chip-accent {
 	color: var(--color-accent);
-	border-color: rgba(169, 184, 196, 0.3);
-	background: rgba(169, 184, 196, 0.06);
+	border-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
+	background: color-mix(in srgb, var(--color-accent) 6%, transparent);
 }
 
 .terminal-chip-accent:hover:not(:disabled) {
 	color: var(--color-foreground);
-	background: rgba(169, 184, 196, 0.12);
-	border-color: rgba(169, 184, 196, 0.45);
+	background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+	border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
 }
 
 /* The chip whose command output is currently displayed. Declared last so it
