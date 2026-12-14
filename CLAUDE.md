@@ -90,7 +90,7 @@ Two other site-styled reveal forms (a mini terminal window, a quiet
 polaroid-style card) still live in the same file as the `terminal`/`card`
 styles, dormant until something calls `openDestiny` with them again.
 `#f0a6ca` (soft pink) is Destiny's color across every reveal — the one
-deliberate named-color exception in the app, same idea as the amber prompt (`--color-prompt` in `globals.css`).
+deliberate named-color exception in the app, same idea as the mint prompt (`--color-prompt` in `globals.css`).
 Not listed in `help`, the suggestion chips, or `ls -la` — konami plus
 curiosity are enough.
 The red traffic light refuses to
@@ -106,7 +106,7 @@ compiling" splash fades up in its place over the same `CosmosSky` starfield
 backdrop the expanding-universe egg uses (see above) — one cosmos, two
 eggs, instead of a separate shader stack just for the splash — with a soft
 dark vignette pooling behind the centered content for contrast. The splash
-shows baby-Luka's photo icon (`public/images/luka-kid.jpg`, amber-`L`
+shows baby-Luka's photo icon (`public/images/luka-kid.jpg`, mint-`L`
 fallback), the name `luka_early_build.app`, and a fake terminal compile
 progress line (`compiling ▓▓▓▓▓░░░░░ 47%`) that crawls, stalls near 99%, and
 drops back on a loop that never finishes — it's v0.1, still compiling,
@@ -150,7 +150,16 @@ glyph map in `welcome-output.tsx`, `aria-hidden` with an `sr-only` text
 alternative); below 640px the banner stays block-letter but stacks
 first/last name on two lines so it never wraps — Luka explicitly wants the
 banner present at every screen size, never collapsed to plain text. There is deliberately no photo, and the GitHub
-graph renders as a terminal-native block sparkline. The terminal aesthetic
+graph renders as a terminal-native block sparkline. The palette is "midnight": navy background/surface
+(`--color-background`, `--color-surface`), mint prompt (`--color-prompt`),
+soft-blue accent (`--color-accent`), all tokens in `app/globals.css` — never
+hardcode them. Under the session sits a quiet server-rendered footer
+(`site-footer.tsx`): Luka's signature (`public/signature.svg`, drawn via CSS
+mask so it takes the text color), the repo's last commit with +/- line
+counts (`lib/github-commit.ts`, hourly ISR, the line drops out on any GitHub
+failure, the diff hides for binary-only commits), and `© year Luka · view
+source`. It fades in last, gated on the session's `data-prompt-ready` via
+`:has()`, with the usual ~3s no-JS fallback. The terminal aesthetic
 and the reveal-by-prompting interaction ARE the product — preserve them in
 every change; don't "improve" it into a generic component library look or
 an auto-playing content dump.
@@ -218,7 +227,8 @@ that same registry, so every path renders identical output.
   required. Actual client components today: `terminal-session.tsx` (typing
   state machine, input handling, chips), `terminal-window.tsx` (window
   chrome interactions), `not-found-terminal.tsx` (reads `usePathname`),
-  `live-age.tsx` (ticking age display), `github-contributions.tsx` +
+  `live-age.tsx` (ticking age display), `relative-time.tsx` (footer's
+  "3 days ago", computed client-side so ISR never serves a stale one), `github-contributions.tsx` +
   `github-contributions-lazy.tsx` (client fetch, lazy-loaded with
   `next/dynamic` and `ssr: false`).
 - **DRY outputs.** Anything rendered more than once (chip vs. typed command
