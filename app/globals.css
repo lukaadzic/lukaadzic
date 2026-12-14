@@ -185,9 +185,8 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 [data-mode="fullscreen"] .terminal-window-titlebar {
 	flex-shrink: 0;
 	z-index: 20;
-	background-color: color-mix(in srgb, var(--color-surface) 88%, transparent);
-	border-bottom: 1px solid
-		color-mix(in srgb, var(--color-accent) 12%, transparent);
+	background-color: var(--color-surface);
+	border-bottom: 1px solid var(--color-hairline);
 }
 
 /* The internal scroll container. `overscroll-behavior: contain` stops
