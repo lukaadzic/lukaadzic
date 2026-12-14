@@ -2,17 +2,20 @@
 
 @theme {
 	/* Palette */
-	--color-background: #0a0f1c;
+	--color-background: #141416;
 	--color-foreground: #ededed;
-	--color-muted: rgba(237, 237, 237, 0.5);
-	--color-faint: rgba(237, 237, 237, 0.35);
+	/* Contrast on --color-surface (WCAG): muted 7.9:1 (AAA), faint 5.4:1 (AA).
+	   Don't drop either below 0.55 — faint carries real text (labels, hints,
+	   footer), not just decoration. */
+	--color-muted: rgba(237, 237, 237, 0.7);
+	--color-faint: rgba(237, 237, 237, 0.55);
 	--color-hairline: rgba(255, 255, 255, 0.08);
-	--color-accent: #8fb4ff;
+	--color-accent: #ffffff;
 	/* Window chrome + dialogs. Translucent variants are color-mixed from it. */
-	--color-surface: #0d1324;
+	--color-surface: #18181b;
 	/* The brand color: prompt, banner, neofetch keys, selection tint. Semantic
 	   greens (penalty goal, executable in `ls`) stay literal on purpose. */
-	--color-prompt: #6ee7c8;
+	--color-prompt: #d6d6d6;
 
 	/* Type — no webfonts. On Apple devices these resolve to the real
 	   Terminal.app font (SF Mono / Menlo), which is the whole point. */
@@ -80,21 +83,10 @@ body {
 }
 
 /* Full-viewport stage behind the terminal window — a soft macOS-wallpaper-
-   style gradient mesh (two large, heavily-darkened color washes plus the
-   original vignette) so the window reads as floating above a desktop rather
+   style soft white wash over the base, monochrome on purpose so the window reads as floating above a desktop rather
    than sitting on a flat void. Kept subtle: the window stays the hero. */
 .terminal-stage {
 	background:
-		radial-gradient(
-			ellipse 60% 50% at 18% 12%,
-			rgba(70, 90, 210, 0.16),
-			transparent 60%
-		),
-		radial-gradient(
-			ellipse 65% 55% at 88% 85%,
-			rgba(130, 70, 150, 0.14),
-			transparent 60%
-		),
 		radial-gradient(
 			ellipse 80% 60% at 50% 15%,
 			rgba(255, 255, 255, 0.05),

@@ -25,9 +25,7 @@ export function PromptLine({
 					{SITE.githubUsername}
 				</span>
 				<span className="text-muted"> </span>
-				<span className={active ? "text-[#6bc7f5]/80" : "text-[#6bc7f5]/50"}>
-					~
-				</span>
+				<span className={active ? "text-muted" : "text-faint"}>~</span>
 				<span className="text-muted"> % </span>
 			</span>
 			<span className="whitespace-pre-wrap break-all text-foreground">

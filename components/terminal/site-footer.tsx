@@ -42,8 +42,8 @@ export async function SiteFooter() {
 						{commit.additions + commit.deletions > 0 && (
 							<>
 								{" "}
-								: <span className="text-prompt">+{commit.additions}</span>{" "}
-								<span className="text-[#e63946]">-{commit.deletions}</span>
+								: <span className="text-foreground">+{commit.additions}</span>{" "}
+								<span>-{commit.deletions}</span>
 							</>
 						)}
 					</ExternalLink>

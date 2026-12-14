@@ -90,7 +90,7 @@ Two other site-styled reveal forms (a mini terminal window, a quiet
 polaroid-style card) still live in the same file as the `terminal`/`card`
 styles, dormant until something calls `openDestiny` with them again.
 `#f0a6ca` (soft pink) is Destiny's color across every reveal — the one
-deliberate named-color exception in the app, same idea as the mint prompt (`--color-prompt` in `globals.css`).
+deliberate named-color exception in the app, same idea as the prompt color (`--color-prompt` in `globals.css`).
 Not listed in `help`, the suggestion chips, or `ls -la` — konami plus
 curiosity are enough.
 The red traffic light refuses to
@@ -106,7 +106,7 @@ compiling" splash fades up in its place over the same `CosmosSky` starfield
 backdrop the expanding-universe egg uses (see above) — one cosmos, two
 eggs, instead of a separate shader stack just for the splash — with a soft
 dark vignette pooling behind the centered content for contrast. The splash
-shows baby-Luka's photo icon (`public/images/luka-kid.jpg`, mint-`L`
+shows baby-Luka's photo icon (`public/images/luka-kid.jpg`, prompt-colored `L`
 fallback), the name `luka_early_build.app`, and a fake terminal compile
 progress line (`compiling ▓▓▓▓▓░░░░░ 47%`) that crawls, stalls near 99%, and
 drops back on a loop that never finishes — it's v0.1, still compiling,
@@ -150,10 +150,12 @@ glyph map in `welcome-output.tsx`, `aria-hidden` with an `sr-only` text
 alternative); below 640px the banner stays block-letter but stacks
 first/last name on two lines so it never wraps — Luka explicitly wants the
 banner present at every screen size, never collapsed to plain text. There is deliberately no photo, and the GitHub
-graph renders as a terminal-native block sparkline. The palette is "midnight": navy background/surface
-(`--color-background`, `--color-surface`), mint prompt (`--color-prompt`),
-soft-blue accent (`--color-accent`), all tokens in `app/globals.css` — never
-hardcode them. Under the session sits a quiet server-rendered footer
+graph renders as a terminal-native block sparkline. The palette is monochrome on purpose: soft charcoal background/surface
+(`#141416` / `#18181b`, never pure black), soft-white prompt/banner
+(`--color-prompt`), white accent (`--color-accent`), all tokens in
+`app/globals.css` — never hardcode them. Text tokens are tuned for WCAG on the surface (muted 7.9:1,
+faint 5.4:1) — keep them there. Nothing relies on hue alone. Color is reserved for semantics and
+easter eggs (traffic lights, `ls` dirs, šahovnica, Destiny's pink, penalty). Under the session sits a quiet server-rendered footer
 (`site-footer.tsx`): Luka's signature (`public/signature.svg`, drawn via CSS
 mask so it takes the text color), the repo's last commit with +/- line
 counts (`lib/github-commit.ts`, hourly ISR, the line drops out on any GitHub
