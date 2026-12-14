@@ -391,7 +391,7 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 
 /* The splash's backdrop is `CosmosSky` (`cosmos-sky.tsx`) — the same
    starfield cosmos the green light's expanding-universe egg uses (`.cosmos-
-   sky`/`.cosmos-dust-layer`/`.cosmos-dot` below), so the two eggs read as one
+   sky`/`.cosmos-canvas` below), so the two eggs read as one
    consistent product rather than two different backdrops. It's plain CSS —
    no chunk to lazy-load, nothing to fall back from — so it's simply always
    there, painted the instant the splash opens.
@@ -406,18 +406,18 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 	pointer-events: none;
 	/* Two jobs: darken the frame edges AND pool soft darkness behind the
 	   centered content so the name/progress/hint stay readable over the
-	   brighter Nighty Night purples. */
+	   brighter nebula glyphs underneath. */
 	background:
 		radial-gradient(
 			ellipse 46% 42% at center,
-			rgba(4, 4, 8, 0.6) 0%,
-			rgba(4, 4, 8, 0.35) 55%,
+			rgba(12, 12, 14, 0.7) 0%,
+			rgba(12, 12, 14, 0.4) 55%,
 			rgba(0, 0, 0, 0) 100%
 		),
 		radial-gradient(
 			ellipse at center,
 			rgba(0, 0, 0, 0) 40%,
-			rgba(5, 5, 8, 0.6) 100%
+			rgba(8, 8, 10, 0.6) 100%
 		);
 }
 
@@ -1247,10 +1247,10 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 	animation: universe-overlay-out 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
-/* The shared cosmos backdrop (`cosmos-sky.tsx`) — near-black, same color
-   family as `.terminal-stage`'s own wallpaper wash (deep blue/purple
-   radials), used by BOTH the universe overlay and the minimize splash so the
-   two eggs read as one consistent product, just at different zoom levels. */
+/* The shared cosmos backdrop (`cosmos-sky.tsx`) — a monochrome ASCII
+   nebula drawn on a canvas over a charcoal base a touch darker than the
+   site's own background, used by BOTH the universe overlay and the minimize
+   splash so the two eggs read as one product at different zoom levels. */
 .cosmos-sky {
 	position: absolute;
 	inset: 0;
@@ -1258,57 +1258,17 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 	overflow: hidden;
 	background:
 		radial-gradient(
-			ellipse 70% 55% at 20% 12%,
-			rgba(80, 60, 150, 0.22),
-			transparent 60%
-		),
-		radial-gradient(
-			ellipse 65% 55% at 85% 82%,
-			rgba(40, 70, 140, 0.18),
-			transparent 60%
-		), #07070a;
+			ellipse 80% 60% at 50% 40%,
+			rgba(255, 255, 255, 0.03),
+			transparent 70%
+		), #0f0f11;
 }
 
-/* Starfield dust — three layers of tiny dots (counts/sizes/durations set in
-   cosmos-sky.tsx), each dot twinkling on its own randomized delay and
-   duration (inline style). Only the farthest layer also drifts, very
-   slowly, via the wrapper's own transform. */
-.cosmos-dust-layer {
+.cosmos-canvas {
 	position: absolute;
 	inset: 0;
-	pointer-events: none;
-}
-
-.cosmos-dot {
-	position: absolute;
-	border-radius: 9999px;
-	background: rgba(255, 255, 255, 0.85);
-	animation-name: cosmos-twinkle;
-	animation-timing-function: ease-in-out;
-	animation-iteration-count: infinite;
-}
-
-@keyframes cosmos-twinkle {
-	0%,
-	100% {
-		opacity: 0.25;
-	}
-	50% {
-		opacity: 0.9;
-	}
-}
-
-@keyframes cosmos-drift {
-	from {
-		transform: translate3d(0, 0, 0);
-	}
-	to {
-		transform: translate3d(-2.5%, 1.5%, 0);
-	}
-}
-
-.cosmos-dust-layer-2 {
-	animation: cosmos-drift 70s ease-in-out infinite alternate;
+	width: 100%;
+	height: 100%;
 }
 
 /* The constellation lines — one SVG layer, `pathLength="1"` on every line
@@ -1539,16 +1499,8 @@ html:has(.terminal-window-frame[data-mode="fullscreen"]) body {
 		transform: none;
 	}
 
-	/* The shared cosmos backdrop (both eggs): a static starfield, no twinkle,
-	   no drift. */
-	.cosmos-dot,
-	.cosmos-dust-layer-2 {
-		animation: none;
-	}
-
-	.cosmos-dot {
-		opacity: 0.55;
-	}
+	/* The shared cosmos backdrop handles reduced motion itself
+	   (cosmos-sky.tsx draws a single still frame). */
 
 	/* The universe overlay: everything else appears instantly, in the same
 	   order (stars, then lines, then chrome) — lines already drawn. Same
