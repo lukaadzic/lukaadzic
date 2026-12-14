@@ -326,7 +326,7 @@ export function TerminalWindow({ children }: TerminalWindowProps) {
 			}}
 		>
 			<div className="terminal-window-chrome">
-				<div className="terminal-window-titlebar relative flex h-[38px] items-center justify-center bg-gradient-to-b from-white/[0.07] to-black/[0.15] px-3 backdrop-blur-sm">
+				<div className="terminal-window-titlebar relative flex h-[38px] items-center justify-center px-3 backdrop-blur-sm">
 					{/* biome-ignore lint/a11y/noStaticElementInteractions: passive intent-warm listener only (loads a script), not a control — the real interactive elements are the buttons inside. */}
 					<div
 						className="absolute left-5 flex items-center gap-2"
