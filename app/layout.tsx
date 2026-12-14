@@ -41,7 +41,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-	themeColor: "#0a0a0a",
+	// Mirrors --color-background in globals.css.
+	themeColor: "#0a0f1c",
 	// The fullscreen terminal extends under notches/home indicators; the
 	// window content compensates via env(safe-area-inset-*) padding.
 	viewportFit: "cover",
