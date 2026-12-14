@@ -15,7 +15,7 @@ const VALUE_CLASS = "min-w-0 break-words text-foreground";
 const WORK_LINK_CLASS =
 	"text-foreground underline decoration-white/20 underline-offset-4 transition-colors duration-200 hover:text-accent";
 
-/** `work` row — C4R and Wharton render as links, everything else stays text. */
+/** `work` row — Wharton and Maritime@Penn render as links, everything else stays text. */
 function WorkRow() {
 	return (
 		<>

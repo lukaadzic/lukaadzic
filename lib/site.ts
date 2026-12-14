@@ -26,8 +26,8 @@ export const SITE = {
 		"Contact Luka Adzic",
 	],
 	email: "lukaadz@wharton.upenn.edu",
-	tagline: "SWE @ C4R · Student @ Wharton · Philadelphia",
-	work: "SWE @ Community for Rigor · AI research @ Wharton",
+	tagline: "Finance & AI research @ Wharton · Philadelphia",
+	work: "Finance & AI research @ Wharton · Founder @ Maritime@Penn",
 	school: "The Wharton School, UPenn",
 	location: "Philadelphia, PA",
 	roots: "Croatia 🇭🇷",
@@ -42,9 +42,9 @@ export const SITE = {
 	githubUsername: "lukaadzic",
 	resumePath: "/ADZIC_LUKA_RESUME.pdf",
 	workLinks: {
-		c4r: "https://www.c4r.io/",
 		wharton: "https://www.wharton.upenn.edu/",
 		sydney: "https://www.sydney.edu.au/",
+		maritime: "https://pennmaritime.club/",
 	},
 } as const;
 
@@ -60,17 +60,15 @@ export type CopyPart = { text: string; href?: string };
 
 /** Renders as `SITE.tagline` — used by the pinned `welcome` greeting. */
 export const TAGLINE_PARTS: readonly CopyPart[] = [
-	{ text: "SWE @ " },
-	{ text: "C4R", href: SITE.workLinks.c4r },
-	{ text: " · Student @ " },
+	{ text: "Finance & AI research @ " },
 	{ text: "Wharton", href: SITE.workLinks.wharton },
 	{ text: " · Philadelphia" },
 ];
 
 /** Renders as `SITE.work` — used by the `about` card's `work` row. */
 export const WORK_PARTS: readonly CopyPart[] = [
-	{ text: "SWE @ " },
-	{ text: "Community for Rigor", href: SITE.workLinks.c4r },
-	{ text: " · AI research @ " },
+	{ text: "Finance & AI research @ " },
 	{ text: "Wharton", href: SITE.workLinks.wharton },
+	{ text: " · Founder @ " },
+	{ text: "Maritime@Penn", href: SITE.workLinks.maritime },
 ];

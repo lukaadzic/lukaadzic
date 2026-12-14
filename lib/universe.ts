@@ -39,8 +39,7 @@ export type Star = {
 
 /** A faint line drawn between two star ids — the constellation is the real
  * chronological chain: roots, childhood abroad, school, current work, and
- * the ambition it's pointed at. `c4r` branches off `purm` instead of sitting
- * in-line — a real fork, not a straight line to gnt.ai. `destiny` is
+ * the ambition it's pointed at. `destiny` is
  * deliberately unlinked — the fixed star everything else orbits, not a
  * waypoint on the trajectory. */
 export const LINKS: readonly (readonly [string, string])[] = [
@@ -49,7 +48,6 @@ export const LINKS: readonly (readonly [string, string])[] = [
 	["wharton", "sydney"],
 	["sydney", "purm"],
 	["purm", "gnt"],
-	["purm", "c4r"],
 ] as const;
 
 export const STARS: readonly Star[] = [
@@ -95,15 +93,6 @@ export const STARS: readonly Star[] = [
 		labelSide: "top",
 		blurb:
 			"penn undergraduate research mentorship @ wharton. an ml pipeline over uk biobank's 500k profiles, predicting who reaches the top of finance and using llms to explain why.",
-	},
-	{
-		id: "c4r",
-		label: "c4r",
-		x: 84,
-		y: 44,
-		labelSide: "bottom",
-		blurb:
-			"building interactive stats education in react, next.js, and d3, on a research-backed platform serving students across 7+ institutions.",
 	},
 	{
 		id: "gnt",

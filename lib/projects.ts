@@ -6,27 +6,16 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
 	{
-		slug: "financial-bubble-detection-dashboard",
-		description: "Real-time financial bubble detection using options data",
-		href: "https://github.com/lukaadzic/financial-bubble-detection-dashboard",
+		slug: "option-implied-bubbles",
+		description:
+			"Option-implied bubble estimates for the S&P 500 and 26 stocks over 1996 to 2023, using the Jarrow-Kwok estimator and validated with a 2,000-trial Monte Carlo.",
+		href: "https://github.com/lukaadzic/option-implied-bubbles",
 	},
 	{
-		slug: "maritime-penn-web-app",
+		slug: "freight-implied-earnings",
 		description:
-			"Penn's first maritime club, founder and president, 100+ members",
-		href: "https://pennmaritime.club/",
-	},
-	{
-		slug: "algorithmic-trading-system-live-pnl",
-		description:
-			"Live systematic trading system running quantitative trend signals plus NLP sentiment on real capital, up 22% in two months.",
-		href: "https://github.com/lukaadzic/Live-Algorithmic-Trading-System",
-	},
-	{
-		slug: "fifa-momentum-tracker",
-		description:
-			"Cracking EAFC/FIFA's dynamic difficulty algorithms through OpenCV and ML-driven pattern recognition.",
-		href: "https://github.com/lukaadzic/fifa-momentum-tracker",
+			"Point-in-time revenue nowcast for Maersk, Hapag-Lloyd, COSCO and ZIM from freight prices, tested out of sample against naive and seasonal baselines.",
+		href: "https://github.com/lukaadzic/freight-implied-earnings",
 	},
 	{
 		slug: "gnt-ai",

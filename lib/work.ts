@@ -11,22 +11,22 @@ export type WorkExperience = {
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
 	{
-		role: "Software Engineer",
-		org: "Community for Rigor",
-		href: SITE.workLinks.c4r,
-		location: "Philadelphia, PA",
-		period: "May 2026 to present",
-		description:
-			"Scaled an NIH-funded research-rigor platform to 10,000+ students across 7+ institutions with interactive React/Next.js exercises, building the MongoDB backend plus the D3.js peer-comparison tools behind it.",
-	},
-	{
 		role: "AI Researcher",
 		org: "The Wharton School, UPenn",
 		href: SITE.workLinks.wharton,
 		location: "Philadelphia, PA",
 		period: "March 2026 to present",
 		description:
-			"Built an explainable pipeline on 40,000+ UK Biobank records comparing a Random Forest baseline to a fine-tuned LLaMA-3-8B, plus a multi-agent pipeline scoring literature evidence for 1,700+ candidate predictors.",
+			"Built ML models predicting executive status from 324K+ UK Biobank health records, fine-tuned LLaMA-3-8B to 0.70 AUROC, fixed a data-leakage bug that cut features from 2,200 to 25 with no loss in accuracy, and built a multi-agent LLM pipeline scoring research evidence for 1,700+ predictors.",
+	},
+	{
+		role: "Founder and President",
+		org: "Maritime@Penn",
+		href: SITE.workLinks.maritime,
+		location: "Philadelphia, PA",
+		period: "September 2024 to present",
+		description:
+			"Founded Penn's first maritime club and grew it to 160+ members across 6 committees, running 18 industry speaker events and recruiting sessions with maritime firms.",
 	},
 	{
 		role: "Quantitative Researcher",
@@ -35,6 +35,6 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
 		location: "Sydney, Australia",
 		period: "May 2025 to August 2025",
 		description:
-			"Built econometric and time-series models in Python and MATLAB to detect speculative price bubbles across 26+ S&P 500 companies, then ran rolling-window backtests across volatility regimes to test signal stability.",
+			"Ran econometric and time-series models in Python and MATLAB to detect price bubbles in 26 S&P 500 stocks over 27 years of equity data (1996 to 2023), with rolling-window backtests that confirmed robustness and lifted forecast accuracy 15%.",
 	},
 ];
