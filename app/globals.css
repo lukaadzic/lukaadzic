@@ -8,6 +8,9 @@
 	--color-faint: rgba(237, 237, 237, 0.35);
 	--color-hairline: rgba(255, 255, 255, 0.08);
 	--color-accent: #a9b8c4;
+	/* The brand color: prompt, banner, neofetch keys, selection tint. Semantic
+	   greens (penalty goal, executable in `ls`) stay literal on purpose. */
+	--color-prompt: #5fd75f;
 
 	/* Type — no webfonts. On Apple devices these resolve to the real
 	   Terminal.app font (SF Mono / Menlo), which is the whole point. */
@@ -28,10 +31,10 @@ body {
 	color: var(--color-foreground);
 }
 
-/* Inside the terminal, selection gets a subtle green tint instead — a small
+/* Inside the terminal, selection gets a subtle prompt-color tint instead — a small
    authentic touch, scoped so the rest of the page keeps the neutral one. */
 .terminal-session ::selection {
-	background: rgba(95, 215, 95, 0.25);
+	background: color-mix(in srgb, var(--color-prompt) 25%, transparent);
 	color: var(--color-foreground);
 }
 

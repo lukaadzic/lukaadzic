@@ -7,8 +7,8 @@ import { SITE, WORK_PARTS } from "@/lib/site";
 const TITLE = SITE.githubUsername;
 const UNDERLINE = "─".repeat(TITLE.length);
 
-/** neofetch-style: keys in a muted green accent, values in foreground. */
-const KEY_CLASS = "text-[#5fd75f]/70";
+/** neofetch-style: keys in a muted prompt-color accent, values in foreground. */
+const KEY_CLASS = "text-prompt/70";
 const VALUE_CLASS = "min-w-0 break-words text-foreground";
 
 /** Same muted-underline treatment as the `contact` row's mailto link below. */
@@ -62,8 +62,8 @@ const ROWS: Array<[string, ReactNode]> = [
 export function AboutOutput() {
 	return (
 		<div className="leading-relaxed">
-			<p className="text-[#5fd75f]">{TITLE}</p>
-			<p className="text-[#5fd75f]" aria-hidden="true">
+			<p className="text-prompt">{TITLE}</p>
+			<p className="text-prompt" aria-hidden="true">
 				{UNDERLINE}
 			</p>
 			<dl className="mt-1 grid grid-cols-[10ch_1fr] gap-x-3 gap-y-0.5">

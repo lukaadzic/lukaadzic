@@ -58,7 +58,7 @@ function SplashPhoto({ src }: { src: string }) {
 		return (
 			<div
 				aria-hidden="true"
-				className="flex h-full w-full items-center justify-center bg-gradient-to-br from-white/[0.07] to-white/[0.02] font-mono text-[40px] text-[#5fd75f]"
+				className="flex h-full w-full items-center justify-center bg-gradient-to-br from-white/[0.07] to-white/[0.02] font-mono text-[40px] text-prompt"
 			>
 				L
 			</div>
