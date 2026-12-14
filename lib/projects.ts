@@ -12,8 +12,6 @@ export type Project = {
 	notes: readonly ProjectNote[];
 };
 
-export const PROJECTS_HEADER = "research";
-
 export const PROJECTS: Project[] = [
 	{
 		slug: "option-implied-bubbles",
