@@ -53,7 +53,7 @@ export const LINKS: readonly (readonly [string, string])[] = [
 export const STARS: readonly Star[] = [
 	{
 		id: "roots",
-		label: "croatia",
+		label: "montenegro & croatia",
 		x: 10,
 		y: 82,
 		labelSide: "right",

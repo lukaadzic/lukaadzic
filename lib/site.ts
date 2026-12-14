@@ -30,7 +30,7 @@ export const SITE = {
 	work: "Finance & AI research @ Wharton · Founder @ Maritime@Penn",
 	school: "The Wharton School, UPenn",
 	location: "Philadelphia, PA",
-	roots: "Croatia 🇭🇷",
+	roots: "Montenegro 🇲🇪 & Croatia 🇭🇷",
 	focus: "finance · markets · code",
 	// Matches `new Date(2005, 11, 7)` from the LiveAge calculation in app/page.tsx.
 	// `month` is 0-indexed (JS Date constructor convention), so 11 = December.
