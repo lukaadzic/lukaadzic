@@ -90,7 +90,7 @@ Two other site-styled reveal forms (a mini terminal window, a quiet
 polaroid-style card) still live in the same file as the `terminal`/`card`
 styles, dormant until something calls `openDestiny` with them again.
 `#f0a6ca` (soft pink) is Destiny's color across every reveal — the one
-deliberate named-color exception in the app, same idea as the green prompt.
+deliberate named-color exception in the app, same idea as the amber prompt (`--color-prompt` in `globals.css`).
 Not listed in `help`, the suggestion chips, or `ls -la` — konami plus
 curiosity are enough.
 The red traffic light refuses to
@@ -106,7 +106,7 @@ compiling" splash fades up in its place over the same `CosmosSky` starfield
 backdrop the expanding-universe egg uses (see above) — one cosmos, two
 eggs, instead of a separate shader stack just for the splash — with a soft
 dark vignette pooling behind the centered content for contrast. The splash
-shows baby-Luka's photo icon (`public/images/luka-kid.jpg`, green-`L`
+shows baby-Luka's photo icon (`public/images/luka-kid.jpg`, amber-`L`
 fallback), the name `luka_early_build.app`, and a fake terminal compile
 progress line (`compiling ▓▓▓▓▓░░░░░ 47%`) that crawls, stalls near 99%, and
 drops back on a loop that never finishes — it's v0.1, still compiling,

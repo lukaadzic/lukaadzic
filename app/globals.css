@@ -10,7 +10,7 @@
 	--color-accent: #a9b8c4;
 	/* The brand color: prompt, banner, neofetch keys, selection tint. Semantic
 	   greens (penalty goal, executable in `ls`) stay literal on purpose. */
-	--color-prompt: #5fd75f;
+	--color-prompt: #ffb454;
 
 	/* Type — no webfonts. On Apple devices these resolve to the real
 	   Terminal.app font (SF Mono / Menlo), which is the whole point. */

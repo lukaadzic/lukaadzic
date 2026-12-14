@@ -11,7 +11,8 @@ const COLOR = {
 	hairline: "rgba(255, 255, 255, 0.08)",
 	foreground: "#ededed",
 	muted: "rgba(237, 237, 237, 0.55)",
-	green: "#5fd75f",
+	// Mirrors --color-prompt in globals.css (no CSS vars in the OG renderer).
+	prompt: "#ffb454",
 	blue: "#6bc7f5",
 	red: "#ff5f57",
 	yellow: "#febc2e",
@@ -79,7 +80,7 @@ export default function Image() {
 				}}
 			>
 				<div style={{ display: "flex", fontSize: 30 }}>
-					<span style={{ color: COLOR.green }}>{SITE.githubUsername}</span>
+					<span style={{ color: COLOR.prompt }}>{SITE.githubUsername}</span>
 					<span style={{ color: COLOR.muted }}>&nbsp;</span>
 					<span style={{ color: COLOR.blue }}>~</span>
 					<span style={{ color: COLOR.muted }}>&nbsp;%&nbsp;</span>
