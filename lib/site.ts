@@ -40,6 +40,14 @@ export const SITE = {
 		day: 7,
 	},
 	githubUsername: "lukaadzic",
+	/** This site's own repo — the footer's "last commit" line and `view source`. */
+	repo: "lukaadzic/lukaadzic",
+	signaturePath: "/signature.svg",
+	footer: {
+		commitLabel: "last portfolio commit",
+		owner: "Luka",
+		sourceLabel: "view source",
+	},
 	resumePath: "/ADZIC_LUKA_RESUME.pdf",
 	workLinks: {
 		wharton: "https://www.wharton.upenn.edu/",
