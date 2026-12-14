@@ -172,7 +172,7 @@ export const DESTINY = {
 		{ hash: "91e3f7c", message: "feat: adopt modro + vida", pink: false },
 		{
 			hash: "b04d22a",
-			message: "init: wharton + c4r + purm2026",
+			message: "init: wharton + purm2026",
 			pink: false,
 		},
 		{

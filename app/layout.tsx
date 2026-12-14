@@ -60,8 +60,8 @@ const personSchema = {
 	},
 	worksFor: {
 		"@type": "Organization",
-		name: "Community for Rigor",
-		url: SITE.workLinks.c4r,
+		name: SITE.school,
+		url: SITE.workLinks.wharton,
 	},
 	alumniOf: {
 		"@type": "CollegeOrUniversity",
