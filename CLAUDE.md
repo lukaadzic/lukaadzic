@@ -46,8 +46,10 @@ that typed command line clears itself away (fade + collapse, the greeting
 shifting up smoothly into its place) before the greeting content prints and
 settles at the top, then the visitor reveals content by prompting — typing
 commands or clicking the suggestion chips under the prompt (`about`,
-`projects`, `github`, `socials`, `cv`, `pets`, `love` — the deliberately
-subtle tab into Destiny's section — and `help`). There is deliberately no
+`projects`, `github`, `socials`, `cv`, `pets`, and `help`). `love` is
+deliberately NOT a chip or in `help` anymore — Luka wants the public surface
+professional; it still works when typed (and Tab-completes), like the other
+hidden eggs. There is deliberately no
 "run everything" command; sections are explored one at a time. The kittens are named after Croatian football legends
 (Modro ← Luka Modrić, Vida ← Domagoj Vida) — real fact, referenced in
 `pets` captions and the `modric` output.
@@ -73,7 +75,7 @@ Domovina" (Hrvatski Band Aid), via the shared `SpotifyPlayer`
 portraits of Modro, Vida & Baby (`pets-output.tsx`) using the same colored-
 cell-grid technique as the `vatreni` šahovnica — grids, palettes, and
 captions live in `lib/easter-eggs.ts` as `PETS`. Luka's girlfriend Destiny has her own FIRST-CLASS
-section: the `destiny` command (visible chip, in `help`)
+section: the `destiny`/`love` command (typed only, no chip, not in `help`)
 renders her photo + card inline (`destiny-output.tsx`, photo path from
 `DESTINY_PHOTO` in `lib/easter-eggs.ts`), plays "our song" underneath via the
 shared `SpotifyPlayer` (`DESTINY_SONG` in `lib/easter-eggs.ts` — Justin
