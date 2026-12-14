@@ -6,14 +6,13 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 const COLOR = {
-	background: "#0a0f1c",
-	chrome: "#0d1324",
+	background: "#141416",
+	chrome: "#18181b",
 	hairline: "rgba(255, 255, 255, 0.08)",
 	foreground: "#ededed",
 	muted: "rgba(237, 237, 237, 0.55)",
 	// Mirrors --color-prompt in globals.css (no CSS vars in the OG renderer).
-	prompt: "#6ee7c8",
-	blue: "#6bc7f5",
+	prompt: "#d6d6d6",
 	red: "#ff5f57",
 	yellow: "#febc2e",
 	trafficGreen: "#28c840",
@@ -82,7 +81,7 @@ export default function Image() {
 				<div style={{ display: "flex", fontSize: 30 }}>
 					<span style={{ color: COLOR.prompt }}>{SITE.githubUsername}</span>
 					<span style={{ color: COLOR.muted }}>&nbsp;</span>
-					<span style={{ color: COLOR.blue }}>~</span>
+					<span style={{ color: COLOR.muted }}>~</span>
 					<span style={{ color: COLOR.muted }}>&nbsp;%&nbsp;</span>
 					<span style={{ color: COLOR.foreground }}>whoami</span>
 				</div>
