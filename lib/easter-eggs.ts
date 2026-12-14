@@ -210,7 +210,7 @@ export type DestinyRowTone = (typeof DESTINY.terminal.rows)[number]["tone"];
  * `vatreni` šahovnica and the `welcome` glyph banner: each grid is an array
  * of equal-length strings, one character per cell, mapped through a small
  * per-pet palette (`.` is always transparent). Only verified facts from
- * Luka: Modro + Vida are domestic shorthair kittens born apr 13, 2026 —
+ * Luka: Modro + Vida are siberian/tabby mix kittens born apr 13, 2026 —
  * Modro darker-coated with dark paws, Vida lighter-coated with white paws
  * (her signature); Baby is a tricolor beagle, "best beagle alive."
  */
@@ -280,7 +280,7 @@ export const PETS: readonly Pet[] = [
 		id: "modro",
 		name: "modro",
 		nameColor: "#6bc7f5",
-		species: "domestic shorthair",
+		species: "siberian / tabby mix",
 		caption:
 			"soft boy, loves to eat, follows his brother's mischief. named after luka modrić.",
 		bornLine: "born apr 13, 2026",
@@ -301,7 +301,7 @@ export const PETS: readonly Pet[] = [
 		id: "vida",
 		name: "vida",
 		nameColor: "#efe6d8",
-		species: "domestic shorthair",
+		species: "siberian / tabby mix",
 		caption:
 			"wild rascal, always jumping, always wrestling his brother. white paws. named after domagoj vida.",
 		bornLine: "born apr 13, 2026",
