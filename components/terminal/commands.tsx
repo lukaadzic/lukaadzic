@@ -251,7 +251,6 @@ export const SUGGESTED_COMMANDS = [
 	"socials",
 	"cv",
 	"pets",
-	"love",
 	"help",
 ];
 
@@ -268,7 +267,6 @@ export const COMMAND_HELP: Array<[string, string]> = [
 	["socials", "where to find me online"],
 	["github", "recent GitHub activity"],
 	["pets", "modro, vida & baby"],
-	["love", "you'll see"],
 	["cv", "open my resume"],
 	["email", "compose an email to me"],
 	["age", "exactly how old I am, right now"],
