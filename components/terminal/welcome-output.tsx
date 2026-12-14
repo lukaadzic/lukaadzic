@@ -48,7 +48,7 @@ export function WelcomeOutput() {
 			{/* >=640px: the full name as a single-line pixel-font banner. */}
 			<pre
 				aria-hidden="true"
-				className="welcome-line welcome-line-2 hidden select-none whitespace-pre font-mono text-[11px] leading-[1.15] text-[#5fd75f] sm:block md:text-[12px]"
+				className="welcome-line welcome-line-2 hidden select-none whitespace-pre font-mono text-[11px] leading-[1.15] text-prompt sm:block md:text-[12px]"
 			>
 				{BANNER_FULL}
 			</pre>
@@ -57,7 +57,7 @@ export function WelcomeOutput() {
 			    stays large without ever overflowing narrow screens. */}
 			<pre
 				aria-hidden="true"
-				className="welcome-line welcome-line-2 select-none whitespace-pre font-mono text-[10px] leading-[1.15] text-[#5fd75f] sm:hidden"
+				className="welcome-line welcome-line-2 select-none whitespace-pre font-mono text-[10px] leading-[1.15] text-prompt sm:hidden"
 			>
 				{BANNER_FIRST}
 				{"\n\n"}

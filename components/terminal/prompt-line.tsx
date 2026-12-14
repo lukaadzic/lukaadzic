@@ -21,7 +21,7 @@ export function PromptLine({
 	return (
 		<div className="flex flex-wrap items-baseline gap-x-2">
 			<span className="shrink-0 whitespace-pre">
-				<span className={active ? "text-[#5fd75f]" : "text-[#5fd75f]/60"}>
+				<span className={active ? "text-prompt" : "text-prompt/60"}>
 					{SITE.githubUsername}
 				</span>
 				<span className="text-muted"> </span>
